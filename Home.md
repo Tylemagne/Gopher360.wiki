@@ -24,7 +24,9 @@ Back: Browser refresh
 
 Start: Left Windows Key
 
-Back + Start: Toggle. Useful for when you launch emulators or open Steam Big Picture mode. Press again to re-enable.
+Start + Back: Toggle. Useful for when you launch emulators or open Steam Big Picture mode. Press again to re-enable.
+
+Start + DPad Up: Enables or Disables controller vibration on hotkeys.
 
 LBumper: Browser previous
 
