@@ -1,5 +1,5 @@
 
-[Download]((https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+[Download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 
 # Welcome to the Gopher360 wiki!
 
